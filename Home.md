@@ -3,6 +3,7 @@ Mendz.Data.Oracle provides a generic Mendz.Data-aware context for ADO.Net-compat
 ## Announcements
 Date | Description
 ---- | -----------
+1/27/2020 | Released v1.2.0.
 10/11/2018 | Released v1.0.0.
 ## Contents
 Name | Description
